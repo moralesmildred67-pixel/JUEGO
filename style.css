@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  background: #0b0b0b;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  text-align: center;
+  margin-top: 60px;
+}
+
+h1 {
+  color: #00e5ff;
+  text-shadow: 0 0 10px #00e5ff;
+}
+
+#instructions {
+  margin: 20px;
+  font-size: 18px;
+}
+
+.neon-green {
+  color: #00ff6a;
+  text-shadow: 0 0 8px #00ff6a;
+}
+
+button {
+  padding: 10px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #ff00ff;
+  color: white;
+  box-shadow: 0 0 10px #ff00ff;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+#reactionBox {
+  margin: 40px auto;
+  width: 300px;
+  height: 150px;
+  background: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #444;
+  cursor: pointer;
+  user-select: none;
+}
+
+#result {
+  font-size: 22px;
+  margin-top: 20px;
+}
+
+.hidden {
+  display: none;
+}
